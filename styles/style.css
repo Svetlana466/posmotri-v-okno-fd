@@ -251,8 +251,7 @@ html {
   flex-direction: column;
   gap: 9px;
   border: none;
-  padding-top:5px;
-    }
+}
 
 .search-form__textfield {
   appearance: none;
@@ -340,9 +339,11 @@ html {
 }
 
 .search-form__submit-button {
+  position: relative;
+  bottom: 5px;
   align-self: flex-end;
   inline-size: 194px;
-  }
+}
 
 .visually-hidden {
   position: absolute;
